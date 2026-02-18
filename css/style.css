@@ -1,6 +1,9 @@
 h1{
-    text-align: center;
-    background-color: aqua;
+    background: #0ff;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     border-radius: 20px;
+    padding: 10px 20px;
+    display: block;      /* mantém como bloco */
+    width: fit-content;  /* largura só do texto */
+    margin: 20px auto;   /* centraliza */
 }
